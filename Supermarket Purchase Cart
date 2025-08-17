@@ -1,0 +1,39 @@
+<div class="cart">
+  <div class="cart-items">
+    <!-- Itens do carrinho serão adicionados aqui -->
+  </div>
+  <div class="cart-summary">
+    <p>Total: <span class="cart-total">R$ 0,00</span></p>
+    <button class="checkout-button">Finalizar Compra</button>
+  </div>
+</div>
+
+.cart {
+  width: 300px;
+  border: 1px solid #ccc;
+  padding: 10px;
+  margin: 20px;
+}
+
+.cart-items {
+  margin-bottom: 10px;
+}
+
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 5px;
+}
+
+.cart-summary {
+  text-align: right;
+}
+
+.checkout-button {
+  background-color: #4CAF50;
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  cursor: pointer;
+}
